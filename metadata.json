@@ -1,0 +1,7 @@
+{
+  "name": "Buzzer - AI Meeting Copilot",
+  "description": "A landing page for Buzzer, an AI-powered copilot for interviews, meetings, and live coding challenges, offering features like real-time hints, translation, and stealth support.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
